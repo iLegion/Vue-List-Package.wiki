@@ -1,4 +1,6 @@
-![Logo](https://ibb.co/3mLN0RS)# Vue List Package
+![Logo](https://i.ibb.co/Khdzp57/Vue-List-Package-Logo.png)
+
+# Vue List Package
 
 ## Installation
 
